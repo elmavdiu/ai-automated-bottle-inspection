@@ -319,14 +319,14 @@ The model's predictions depend on the quality and diversity of the training data
 
 ### Real-Time Detection
 
-![Real-time bottle inspection](Report_final/figures/results/inspected_good.png)
+![Real-time bottle inspection](images/inspected_good.png)
 
 The system detects the bottle and cap in real time and displays the corresponding
 bounding boxes and confidence scores.
 
 ### Defect Detection
 
-![Crooked cap detection](Report_final/figures/results/inspected_crooked.png)
+![Crooked cap detection](images/inspected_crooked.png)
 
 A crooked cap is detected and classified as a defect, resulting in a FAIL inspection.
 ## Future Improvements
