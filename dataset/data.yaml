@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['bottle', 'cap', 'crooked_cap']
+
+roboflow:
+  workspace: elmas-workspace
+  project: bottle_ai-v6z8p
+  version: dataset
+  license: Private
+  url: https://app.roboflow.com/elmas-workspace/bottle_ai-v6z8p/dataset

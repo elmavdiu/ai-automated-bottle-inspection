@@ -1,0 +1,67 @@
+#Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+#ML learning model files
+*.pt
+!models/best.pt
+
+#YOLO training outputs
+runs/
+**/runs/
+
+#Dataset cache files
+*.cache
+
+#Raw/local images
+photos_raw/
+normal_photos/
+screenshots_raw/
+screenshots_cropped/
+
+#Local logs
+inspection_log.csv
+
+#temporary files
+tmpnfo2dqvm.PNG
+
+#report
+report/
+Bericht/
+Beicht_final/
+Report_final/
+
+#latex generated files
+*.aux
+*.log
+*.out
+*.toc
+*.bcf
+*.run.xml
+*.synctex.gz
+*.tex
+
+# presentation
+presentation/
+*.pptx
+
+# Dataset export archives
+*.zip
+Test Dataset/
+
+#camera test images
+camera_*.jpg
+
+#not needed .py files
+inspection_system.py
+inspection_system_iz.py
+live_detection.py
+
+#notebooks
+*.ipynb
+!notebooks/01_training.ipynb
+notebooks/camera_test.py
+
+# Preliminary test images
+test_images/
