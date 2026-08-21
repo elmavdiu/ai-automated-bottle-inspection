@@ -300,9 +300,9 @@ The model was trained on a relatively small custom dataset. A larger and more di
 
 ### Limited Defect Detection
 
-The current model is configured to detect only one specific bottle defect: a **crooked or misaligned cap**.
+The current model is configured to detect only two specific bottle defects: a **crooked or misaligned cap** and a **missing cap**.
 
-Other potential defects, such as missing caps, damaged bottles, incorrect fill levels, or damaged labels, are not currently included in the detection classes.
+Other potential defects, such as damaged bottles, incorrect fill levels, or damaged labels, are not currently included in the detection classes.
 
 ### Camera and Environment Dependence
 
